@@ -390,8 +390,8 @@ const svgURL = k => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(SVG
 
 /* ---------- sample photos (bell pepper test images, Imperfect Foods dataset, CC0) ---------- */
 const PHOTOS = {
-  s_fresh:'samples/fresh.jpg', s_cosmetic:'samples/cosmetic.jpg',
-  s_cosmetic2:'samples/cosmetic2.jpg', s_spoiled:'samples/spoiled.jpg'
+  s_fresh:'fresh.jpg', s_cosmetic:'cosmetic.jpg',
+  s_cosmetic2:'cosmetic2.jpg', s_spoiled:'spoiled.jpg'
 };
 const SAMPLES = [
   {key:'s_fresh', label:'فلفل سليم', crop:'pepper'},
@@ -497,7 +497,7 @@ let USER=null;
 function initCaps(){ Store.goLocal(); loadModel().catch(()=>{}); }
 
 /* ---------- AI grading: our Teachable Machine model (folder model/) ---------- */
-const MODEL_URL = './model/';
+const MODEL_URL = './';
 const MIN_CONF = 0.70;   // below this the farmer is asked to retake the photo
 const LABEL_TO_GRADE = {'Fresh':'fresh', 'Cosmetic defect':'cosmetic', 'Spoiled':'spoiled'};
 const NOTES = {
