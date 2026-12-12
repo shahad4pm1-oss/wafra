@@ -1,0 +1,1 @@
+{"tfjsVersion":"1.3.1","tmVersion":"2.4.4","packageName":"@teachablemachine/image","packageVersion":"0.8.5","modelName":"wafra-crop-inspection","timeStamp":"2026-12-12T11:34:17.886Z","userMetadata":{},"labels":["Fresh","Cosmetic defect","Spoiled"],"imageSize":224}
